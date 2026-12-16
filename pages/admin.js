@@ -40,7 +40,7 @@ export default function Admin() {
       return alert("Tidak ada data video valid yang bisa diproses! Cek format inputnya.");
     }
 
-    const { error } = await supabase.from('videos3').insert(dataToInsert);
+    const { error } = await supabase.from('videos2').insert(dataToInsert);
     
     if (error) {
       alert("Error: " + error.message);
